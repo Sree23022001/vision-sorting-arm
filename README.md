@@ -12,5 +12,3 @@ On a Linux machine without a display, set `MUJOCO_GL=egl`.
 
 Result (50 seeded trials): 200 blocks, correctly sorted 200 (100.0%), position error: mean 0.3 mm, max 0.6 mm.
 
-Limits: simulation only, two block sizes, blocks do not touch, 2 mm simulated depth noise,
-suction and arm motion are kinematic (no contact physics).
